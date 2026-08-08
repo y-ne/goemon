@@ -4,7 +4,7 @@
 
 #define ONBOARD_LED_PIN 25
 
-void core1_main() {
+void main_core1() {
 	for (;;) {
 		printf("[1]hello mom!\r\n");
 		sleep_ms(500);
@@ -19,7 +19,7 @@ int main() {
 
 	gpio_put(ONBOARD_LED_PIN, 1);
 
-	multicore_launch_core1(core1_main);
+	multicore_launch_core1(main_core1);
 
 	for (;;) {
 		printf("[0]hello mom!\r\n");
