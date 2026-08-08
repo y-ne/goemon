@@ -10,6 +10,9 @@ add_executable(goemon
 	main.c
 )
 
+pico_enable_stdio_usb(goemon 1)
+pico_enable_stdio_uart(goemon 0)
+
 target_link_libraries(goemon pico_stdlib)
 
 pico_add_extra_outputs(goemon)

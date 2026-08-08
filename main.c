@@ -12,7 +12,8 @@ int main() {
 	gpio_put(ONBOARD_LED_PIN, 1);
 
 	for (;;) {
-
+		printf("hello mom!\r\n");
+		sleep_ms(1000);
 	}
 
 	return 0;
